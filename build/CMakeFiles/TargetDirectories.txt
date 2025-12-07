@@ -1,0 +1,3 @@
+C:/Users/Home/Desktop/C++/TextImages/build/CMakeFiles/TextImages.dir
+C:/Users/Home/Desktop/C++/TextImages/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/Home/Desktop/C++/TextImages/build/CMakeFiles/ZERO_CHECK.dir

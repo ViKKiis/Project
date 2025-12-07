@@ -1,0 +1,10 @@
+^C:\USERS\HOME\DESKTOP\C++\TEXTIMAGES\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/Home/Desktop/C++/TextImages -BC:/Users/Home/Desktop/C++/TextImages/build --check-stamp-file C:/Users/Home/Desktop/C++/TextImages/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

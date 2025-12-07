@@ -1,0 +1,10 @@
+^C:\USERS\HOME\DESKTOP\C++\TEXTIMAGES\BUILD\CMAKEFILES\7F8203A73D558DC8EFC7DB461A15091B\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/Home/Desktop/C++/TextImages -BC:/Users/Home/Desktop/C++/TextImages/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/Home/Desktop/C++/TextImages/build/TextImages.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
